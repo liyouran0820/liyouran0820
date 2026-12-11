@@ -1,12 +1,12 @@
 {
   "user": "liyouran0820",
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "year": 2026,
   "stars": 21,
-  "commits": 190,
+  "commits": 191,
   "reviews": 0,
   "followers": 4,
-  "prs": 35,
+  "prs": 36,
   "issues": 0,
   "languages": [
     {
@@ -16,7 +16,7 @@
     },
     {
       "name": "PHP",
-      "bytes": 164459,
+      "bytes": 166179,
       "color": "#4F5D95"
     },
     {
@@ -61,10 +61,6 @@
     }
   ],
   "days": [
-    {
-      "date": "2026-11-09",
-      "count": 0
-    },
     {
       "date": "2026-11-10",
       "count": 0
@@ -184,6 +180,10 @@
     {
       "date": "2026-12-09",
       "count": 2
+    },
+    {
+      "date": "2026-12-10",
+      "count": 4
     }
   ]
 }
