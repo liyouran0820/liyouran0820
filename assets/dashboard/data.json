@@ -2,8 +2,8 @@
   "user": "liyouran0820",
   "as_of": "2026-12-31",
   "year": 2026,
-  "stars": 21,
-  "commits": 192,
+  "stars": 22,
+  "commits": 195,
   "reviews": 0,
   "followers": 4,
   "prs": 37,
@@ -11,7 +11,7 @@
   "languages": [
     {
       "name": "JavaScript",
-      "bytes": 591351,
+      "bytes": 707396,
       "color": "#f1e05a"
     },
     {
@@ -20,14 +20,14 @@
       "color": "#4F5D95"
     },
     {
+      "name": "HTML",
+      "bytes": 123203,
+      "color": "#e34c26"
+    },
+    {
       "name": "Python",
       "bytes": 121173,
       "color": "#3572A5"
-    },
-    {
-      "name": "HTML",
-      "bytes": 108630,
-      "color": "#e34c26"
     },
     {
       "name": "Swift",
@@ -36,7 +36,7 @@
     },
     {
       "name": "CSS",
-      "bytes": 61473,
+      "bytes": 84555,
       "color": "#663399"
     },
     {
