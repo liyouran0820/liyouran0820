@@ -1,9 +1,9 @@
 {
   "user": "liyouran0820",
-  "as_of": "2026-12-31",
-  "year": 2026,
+  "as_of": "2027-01-01",
+  "year": 2027,
   "stars": 22,
-  "commits": 195,
+  "commits": 0,
   "reviews": 0,
   "followers": 4,
   "prs": 37,
@@ -11,7 +11,7 @@
   "languages": [
     {
       "name": "JavaScript",
-      "bytes": 707396,
+      "bytes": 723121,
       "color": "#f1e05a"
     },
     {
@@ -21,7 +21,7 @@
     },
     {
       "name": "HTML",
-      "bytes": 123203,
+      "bytes": 123744,
       "color": "#e34c26"
     },
     {
@@ -30,14 +30,14 @@
       "color": "#3572A5"
     },
     {
+      "name": "CSS",
+      "bytes": 87044,
+      "color": "#663399"
+    },
+    {
       "name": "Swift",
       "bytes": 85928,
       "color": "#F05138"
-    },
-    {
-      "name": "CSS",
-      "bytes": 84555,
-      "color": "#663399"
     },
     {
       "name": "GDScript",
@@ -61,10 +61,6 @@
     }
   ],
   "days": [
-    {
-      "date": "2026-11-30",
-      "count": 6
-    },
     {
       "date": "2026-12-01",
       "count": 4
@@ -184,6 +180,10 @@
     {
       "date": "2026-12-30",
       "count": 0
+    },
+    {
+      "date": "2026-12-31",
+      "count": 4
     }
   ]
 }
