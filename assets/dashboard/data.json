@@ -3,7 +3,7 @@
   "as_of": "2027-01-01",
   "year": 2027,
   "stars": 22,
-  "commits": 0,
+  "commits": 7,
   "reviews": 0,
   "followers": 4,
   "prs": 37,
@@ -11,7 +11,7 @@
   "languages": [
     {
       "name": "JavaScript",
-      "bytes": 723121,
+      "bytes": 789398,
       "color": "#f1e05a"
     },
     {
@@ -21,17 +21,17 @@
     },
     {
       "name": "HTML",
-      "bytes": 123744,
+      "bytes": 131076,
       "color": "#e34c26"
     },
     {
       "name": "Python",
-      "bytes": 121173,
+      "bytes": 122176,
       "color": "#3572A5"
     },
     {
       "name": "CSS",
-      "bytes": 87044,
+      "bytes": 106972,
       "color": "#663399"
     },
     {
